@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dildar Fashion House</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #101010;
+      color: #f5f5f5;
+      line-height: 1.5;
+    }
+    header {
+      background: #080808;
+      border-bottom: 1px solid #b89545;
+      padding: 18px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .logo { color: #d8b45c; font-size: 22px; font-weight: 700; }
+    nav a { color: #fff; text-decoration: none; margin-left: 16px; font-size: 14px; }
+    .hero {
+      text-align: center;
+      padding: 68px 18px;
+      background: linear-gradient(135deg, #191919, #302513);
+    }
+    .hero h1 { color: #e2bd67; font-size: clamp(30px, 6vw, 48px); margin-bottom: 12px; }
+    .hero p { color: #ddd; margin-bottom: 24px; }
+    .btn {
+      display: inline-block;
+      background: #d8b45c;
+      color: #111;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 5px;
+      font-weight: 700;
+    }
+    .section { padding: 42px 5%; }
+    .section h2 { text-align: center; color: #e2bd67; margin-bottom: 26px; font-size: 28px; }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: #1d1d1d;
+      border: 1px solid #38302a;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: center;
+      padding-bottom: 18px;
+    }
+    .card img { width: 100%; height: 230px; object-fit: cover; display: block; }
+    .card h3 { margin: 14px 8px 4px; }
+    .price { color: #e2bd67; font-weight: 700; margin-bottom: 12px; }
+    .card .btn { padding: 9px 16px; font-size: 14px; }
+    .about { text-align: center; max-width: 720px; margin: auto; color: #ccc; }
+    footer { background: #080808; text-align: center; padding: 22px 12px; color: #aaa; border-top: 1px solid #38302a; }
+    @media (max-width: 480px) {
+      header { justify-content: center; }
+      nav a { margin: 0 7px; }
+      .card img { height: 210px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Dildar Fashion House</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Style That Speaks</h1>
+    <p>Discover everyday fashion for men, women and kids.</p>
+    <a class="btn" href="#products">Shop Now</a>
+  </section>
+
+  <section class="section" id="products">
+    <h2>Our Collection</h2>
+    <div class="products">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="Classic T-shirt">
+        <h3>Classic T-Shirt</h3><p class="price">₹499</p>
+        <a class="btn" href="#contact">Order Now</a>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=700" alt="Blue jeans">
+        <h3>Blue Denim Jeans</h3><p class="price">₹999</p>
+        <a class="btn" href="#contact">Order Now</a>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1516762689617-e1cff9a5e6da?w=700" alt="Women's fashion outfit">
+        <h3>Women's Outfit</h3><p class="price">₹899</p>
+        <a class="btn" href="#contact">Order Now</a>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=700" alt="Kids clothing">
+        <h3>Kids Wear</h3><p class="price">₹599</p>
+        <a class="btn" href="#contact">Order Now</a>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700" alt="Sports shoes">
+        <h3>Sports Shoes</h3><p class="price">₹1,499</p>
+        <a class="btn" href="#contact">Order Now</a>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700" alt="Fashion jacket">
+        <h3>Fashion Jacket</h3><p class="price">₹1,299</p>
+        <a class="btn" href="#contact">Order Now</a>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=700" alt="Casual shirt">
+        <h3>Casual Shirt</h3><p class="price">₹799</p>
+        <a class="btn" href="#contact">Order Now</a>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=700" alt="Casual sneakers">
+        <h3>Casual Sneakers</h3><p class="price">₹1,199</p>
+        <a class="btn" href="#contact">Order Now</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About Us</h2>
+    <p class="about">Welcome to Dildar Fashion House. Explore stylish and comfortable fashion for every day. Our collection is a sample catalogue; product availability and prices can be updated by the shop owner.</p>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <p class="about">To order, contact the shop owner directly and confirm the product, size, price and delivery details.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Dildar Fashion House. All rights reserved.</p>
+  </footer>
+</body>
+</html>
